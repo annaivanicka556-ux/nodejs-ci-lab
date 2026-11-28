@@ -153,3 +153,5 @@ See [LICENSE](LICENSE) for details.
 ---
 
 > _Replace this text with project-specific details as needed._
+
+CI test: updated 2026-11-28
